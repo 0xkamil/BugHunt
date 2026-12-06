@@ -1,0 +1,70 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.token
+secrets.*
+
+# Local runtime data (the application currently writes to C:\\BugTool)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*-journal
+*.journal
+BugTool/
+workbench.db*
+bridge_token.txt
+fingerprint.key
+
+# Logs, scan output and captured traffic
+*.log
+logs/
+results/
+reports/
+burp/
+burp-exports/
+*.burp
+*.burpdata
+*.har
+*.http
+*.pcap
+*.pcapng
+
+# Browser profiles and session state
+playwright/.auth/
+browser-profile/
+browser-profiles/
+user-data-dir/
+chrome-profile/
+chromium-profile/
+
+# IDE and operating system files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
