@@ -18,7 +18,11 @@ These capabilities do not establish that a target is safe to test or that a find
 
 ## Screenshots
 
-No project screenshots are currently included.
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/c29a3e75-33cb-45df-8a90-25cca4e6bf62" />
+
+<img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/8797e09a-23ae-4b64-b45d-00457cafeec7" />
+
+<img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/027494d4-b5e6-4e33-a8e8-e3cbdccf43e0" />
 
 ## Architecture and workflow
 
